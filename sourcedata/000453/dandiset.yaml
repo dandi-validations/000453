@@ -1,0 +1,76 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.3/context.json
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  approach:
+  - name: microscopy approach; cell population imaging
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: two-photon microscopy technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 585094360
+  numberOfFiles: 2
+  numberOfSubjects: 3
+  schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured:
+  - TwoPhotonSeries
+  - ImagingPlane
+  - OpticalChannel
+citation: Rinehart, Duane (2023) Guide to the construction and use of an adaptive
+  optics two-photon microscope with direct wavefront sensing (Version draft) [Data
+  set]. DANDI archive. https://dandiarchive.org/dandiset/000453/draft
+contributor:
+- affiliation: []
+  email: duane.rinehart@gmail.com
+  includeInCitation: true
+  name: Rinehart, Duane
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+dateCreated: '2023-03-02T21:18:25.712445+00:00'
+description: Two-photon microscopy, combined with appropriate optical labeling, has
+  enabled the study of structure and function throughout animals and their organ systems,
+  especially nervous systems. This methodology enables, for example, the measurement
+  and tracking of sub-micrometer structures within brain cells, the spatio-temporal
+  mapping of spikes in individual neurons, and the spatio-temporal mapping of transmitter
+  release in individual synapses. Yet the spatial resolution of two-photon microscopy
+  rapidly degrades as imaging is attempted at depths more than a few scattering lengths
+  into tissue, i.e., below the superficial layers that constitute the top 300 to 400 µm
+  of neocortex. To obviate this limitation, we measure the wavefront of the guide
+  star at the focus of the excitation beam and utilize adaptive optics that alters
+  the incident wavefront to achieve an improved focal volume. We describe the construction,
+  calibration, and operation of a two-photon microscope that incorporates adaptive
+  optics to restore diffraction-limited resolution throughout the nearly 900 µm depth
+  of mouse cortex. Our realization utilizes a guide star formed by excitation of red-shifted
+  dye within the blood serum to directly measure the wavefront. We incorporate predominantly
+  commercial optical, optomechanical, mechanical, and electronic components; computer
+  aided design models of the exceptional custom components are supplied. The resultant
+  adaptive-optics two-photon microscope is modular and allows for expanded imaging
+  and optical excitation capabilities. We demonstrate our methodology in mouse neocortex
+  by imaging the morphology of somatostatin-expressing neurons that lie 700 µm beneath
+  the pia, calcium dynamics of layer 5b projection neurons, and thalamocortical glutamate
+  transmission to L4 neurons.
+id: DANDI:000453/draft
+identifier: DANDI:000453
+license:
+- spdx:CC0-1.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000453/versions/draft/assets/
+name: Guide to the construction and use of an adaptive optics two-photon microscope
+  with direct wavefront sensing
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.3
+url: https://dandiarchive.org/dandiset/000453/draft
+version: draft
